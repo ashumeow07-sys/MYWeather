@@ -1,7 +1,7 @@
 import os
 import socket
 import requests
-from google import genai
+from google.generativeai as genai
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel
